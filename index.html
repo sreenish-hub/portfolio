@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sreenish T — Full-Stack Developer &amp; Design Engineer</title>
+    <meta name="description" content="Portfolio of Sreenish T, a Full-Stack Developer from Kerala, India building thoughtful digital experiences, modern frontends, and functional web products." />
+    <meta name="theme-color" content="#F4F2EC" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Sreenish T — Full-Stack Developer" />
+    <meta property="og:description" content="Playful, experimental design-engineering portfolio of Sreenish T." />
+    <meta property="og:type" content="website" />
+
+    <!-- Fonts: Geist & Geist Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Primary Navigation">
+            <a href="#" class="logo" aria-label="Sreenish T Home">
+                <span class="logo-dot" aria-hidden="true"></span>
+                <span>SREENISH.T</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="primary-nav"
+                aria-label="Toggle navigation menu"
+            >
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+
+            <ul id="primary-nav" class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Toolbox</a></li>
+                <li><a href="#projects" class="nav-link">Works</a></li>
+                <li><a href="#journey" class="nav-link">Journey</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- PHASE 3: HERO -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="container hero-grid">
+                <!-- Left: Pixel Avatar + Stickers -->
+                <div class="hero-visual" data-reveal="up">
+                    <div class="avatar-frame">
+                        <img
+                            src="./assets/sreenish-pixel-avatar.png"
+                            alt="Pixel-art portrait of Sreenish T"
+                            class="pixel-avatar"
+                            width="1024"
+                            height="1024"
+                        />
+                        <div class="pixel-scanline" aria-hidden="true"></div>
+                        <span class="avatar-badge">FIG. 01 — PIXEL SELF</span>
+                    </div>
+
+                    <!-- Decorative stickers with subtle scroll parallax -->
+                    <div class="sticker sticker-blue" data-parallax="-0.08" aria-hidden="true">
+                        <span class="sticker-mono">LOC //</span> KERALA, IN
+                    </div>
+                    <div class="sticker sticker-orange" data-parallax="0.1" aria-hidden="true">
+                        &lt;/&gt; FULL-STACK
+                    </div>
+                    <div class="sticker sticker-paper" data-parallax="-0.05" aria-hidden="true">
+                        ✦ PLAYFUL WEB
+                    </div>
+                </div>
+
+                <!-- Right: Typography + Floating Mascot -->
+                <div class="hero-content">
+                    <div class="hero-meta stagger-item">
+                        <span class="status-pill">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            Available for new projects
+                        </span>
+                        <span class="meta-location">Kerala, India</span>
+                    </div>
+
+                    <div class="hero-title-wrap">
+                        <h1 id="hero-heading" class="hero-title stagger-item">
+                            HELLO, I'M <br />
+                            <span class="title-accent">SREENISH.</span>
+                        </h1>
+
+                        <!-- Consistent 3D-shaded Interactive Mascot -->
+                        <div class="mascot-anchor hero-mascot" data-mascot="hero" aria-hidden="true">
+                            <svg class="mascot-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <ellipse cx="60" cy="108" rx="26" ry="5" fill="#202020" fill-opacity="0.10" />
+                                <!-- Antenna -->
+                                <line x1="60" y1="26" x2="60" y2="14" stroke="#202020" stroke-width="2.75" stroke-linecap="round" />
+                                <circle cx="60" cy="12" r="5" fill="#EBA47F" stroke="#202020" stroke-width="2" />
+                                <!-- Ears -->
+                                <rect x="18" y="50" width="10" height="20" rx="5" fill="#D9C9E8" stroke="#202020" stroke-width="2.2" />
+                                <rect x="92" y="50" width="10" height="20" rx="5" fill="#D9C9E8" stroke="#202020" stroke-width="2.2" />
+                                <!-- Rounded Clay Body -->
+                                <rect x="25" y="26" width="70" height="66" rx="26" fill="#718BFF" stroke="#202020" stroke-width="2.5" />
+                                <!-- Soft 3D Highlight -->
+                                <ellipse cx="44" cy="37" rx="10" ry="4" transform="rotate(-18 44 37)" fill="#FFFFFF" fill-opacity="0.34" />
+                                <!-- Visor -->
+                                <rect x="35" y="45" width="50" height="28" rx="12" fill="#202020" />
+                                <!-- Tracking Eyes -->
+                                <g class="mascot-eyes">
+                                    <circle class="eye-pupil" cx="49" cy="59" r="4.5" fill="#F4F2EC" />
+                                    <circle class="eye-pupil" cx="71" cy="59" r="4.5" fill="#F4F2EC" />
+                                </g>
+                                <!-- Smile -->
+                                <path d="M54 81C56.5 83.5 63.5 83.5 66 81" stroke="#202020" stroke-width="2.5" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <p class="hero-intro stagger-item">
+                        I'm a Full-Stack Developer who enjoys building thoughtful digital experiences, exploring new technologies and turning ideas into functional products.
+                    </p>
+
+                    <div class="hero-actions stagger-item">
+                        <a href="#contact" class="btn btn-primary">
+                            <span>Let's Talk</span>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <a href="#projects" class="btn btn-outline">Selected Works</a>
+                    </div>
+
+                    <div class="hero-socials stagger-item" aria-label="Social profiles">
+                        <span class="meta-label">FIND ME ON</span>
+                        <div class="social-pills">
+                            <a href="https://github.com/sreenish-hub/" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub ↗</a>
+                            <a href="https://www.linkedin.com/in/sreenish-148a64365" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn ↗</a>
+                            <a href="https://www.instagram.com/sreenishh_" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHASE 4: ABOUT -->
+        <section id="about" class="section about-section" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="section-meta" data-reveal="up">
+                    <span class="meta-index">01 / PROFILE</span>
+                    <span class="meta-tag">FULL-STACK &amp; DESIGN ENGINEERING</span>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-copy" data-reveal="up">
+                        <h2 id="about-heading" class="section-heading">A LITTLE ABOUT ME</h2>
+
+                        <p class="lead-paragraph">
+                            I'm <strong>Sreenish T</strong>, a Full-Stack Developer based in Kerala, India, focused on crafting fast, responsive, and memorable web experiences.
+                        </p>
+
+                        <p>
+                            For me, building for the web sits right at the intersection of <strong>frontend engineering</strong>, <strong>backend systems</strong>, and <strong>creative problem-solving</strong>. I enjoy taking an idea from a rough sketch in Figma to clean, accessible React interfaces backed by reliable Node.js and Java services.
+                        </p>
+
+                        <p>
+                            Whether I'm refining micro-interactions on a landing page or structuring an application from the ground up, I care deeply about performance, clean architecture, and continuous learning through personal projects.
+                        </p>
+
+                        <div class="about-pillars">
+                            <div class="pillar-item">
+                                <span class="pillar-dot blue" aria-hidden="true"></span>
+                                <span>Performance First</span>
+                            </div>
+                            <div class="pillar-item">
+                                <span class="pillar-dot orange" aria-hidden="true"></span>
+                                <span>Mobile Optimized</span>
+                            </div>
+                            <div class="pillar-item">
+                                <span class="pillar-dot ink" aria-hidden="true"></span>
+                                <span>Clean Architecture</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-visual" data-reveal="up">
+                        <div class="editorial-photo-wrap">
+                            <img
+                                src="./assets/sreenish-portrait.jpg"
+                                alt="Sreenish T — Full-Stack Web Developer"
+                                loading="lazy"
+                                class="editorial-photo"
+                            />
+                            <div class="annotation-note" data-parallax="0.06">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                                    <path d="M4 22C10 20 15 14 18 5M18 5L12 8M18 5L22 10" stroke="#202020" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                <span>Always tinkering with code &amp; interfaces</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHASE 5: SKILLS / TOOLBOX -->
+        <section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+            <div class="container">
+                <div class="section-meta" data-reveal="up">
+                    <span class="meta-index">02 / STACK</span>
+                    <span class="meta-tag">VERIFIED TECHNOLOGIES</span>
+                </div>
+
+                <div class="skills-header" data-reveal="up">
+                    <h2 id="skills-heading" class="section-heading">MY DIGITAL TOOLBOX</h2>
+                    <p class="section-subcopy">
+                        The core languages, frameworks, and design tools I use to turn concepts into working products.
+                    </p>
+                </div>
+
+                <div class="toolbox-groups">
+                    <!-- Frontend & Design -->
+                    <div class="toolbox-group" data-reveal="up">
+                        <div class="group-header">
+                            <span class="group-label">01 — FRONTEND &amp; UI</span>
+                            <span class="group-pill">INTERFACE CRAFT</span>
+                        </div>
+                        <div class="skills-grid">
+                            <button type="button" class="skill-tile" data-tooltip="Semantic markup &amp; accessible document structure">
+                                <img src="./assets/html.png" loading="lazy" alt="HTML5" />
+                                <span class="skill-name">HTML5</span>
+                                <span class="skill-tag">Markup</span>
+                            </button>
+                            <button type="button" class="skill-tile" data-tooltip="Modern layouts, Grid, Flexbox &amp; motion">
+                                <img src="./assets/css.png" loading="lazy" alt="CSS3" />
+                                <span class="skill-name">CSS3</span>
+                                <span class="skill-tag">Styling</span>
+                            </button>
+                            <button type="button" class="skill-tile" data-tooltip="Interactive logic, DOM &amp; async web APIs">
+                                <img src="./assets/javascript.png" loading="lazy" alt="JavaScript" />
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-tag">Language</span>
+                            </button>
+                            <button type="button" class="skill-tile" data-tooltip="Component-driven interfaces &amp; state">
+                                <img src="./assets/react.png" loading="lazy" alt="React" />
+                                <span class="skill-name">React</span>
+                                <span class="skill-tag">Library</span>
+                            </button>
+                            <button type="button" class="skill-tile" data-tooltip="Rapid responsive grids &amp; UI utilities">
+                                <img src="./assets/bootstrap.png" loading="lazy" alt="Bootstrap" />
+                                <span class="skill-name">Bootstrap</span>
+                                <span class="skill-tag">Framework</span>
+                            </button>
+                            <button type="button" class="skill-tile" data-tooltip="Wireframing, visual systems &amp; prototyping">
+                                <img src="./assets/figma.png" loading="lazy" alt="Figma" />
+                                <span class="skill-name">Figma</span>
+                                <span class="skill-tag">Design</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Backend & Workflow -->
+                    <div class="toolbox-group" data-reveal="up">
+                        <div class="group-header">
+                            <span class="group-label">02 — BACKEND &amp; WORKFLOW</span>
+                            <span class="group-pill orange">SYSTEMS &amp; GIT</span>
+                        </div>
+                        <div class="skills-grid skills-grid-compact">
+                            <button type="button" class="skill-tile" data-tooltip="Server-side JavaScript &amp; APIs">
+                                <img src="./assets/node js.png" loading="lazy" alt="Node.js" />
+                                <span class="skill-name">Node.js</span>
+                                <span class="skill-tag">Runtime</span>
+                            </button>
+                            <button type="button" class="skill-tile" data-tooltip="Object-oriented programming &amp; backend foundations">
+                                <img src="./assets/java.png" loading="lazy" alt="Java" />
+                                <span class="skill-name">Java</span>
+                                <span class="skill-tag">Language</span>
+                            </button>
+                            <button type="button" class="skill-tile" data-tooltip="Version control, collaboration &amp; Pages">
+                                <img src="./assets/github.png" loading="lazy" alt="GitHub" />
+                                <span class="skill-name">GitHub</span>
+                                <span class="skill-tag">Workflow</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHASE 6: PROJECT SHOWCASE -->
+        <section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+            <div class="container">
+                <div class="section-meta" data-reveal="up">
+                    <span class="meta-index">03 / SELECTED WORKS</span>
+                    <span class="meta-tag">FOUR FEATURED BUILDS</span>
+                </div>
+
+                <div class="projects-header" data-reveal="up">
+                    <h2 id="projects-heading" class="section-heading">THINGS I'VE BUILT.</h2>
+                    <p class="section-subcopy">
+                        An editorial look at four web experiences I've designed and engineered. Select any project to inspect details.
+                    </p>
+                </div>
+
+                <div class="editorial-projects">
+                    <!-- 01 — Arjun Portfolio -->
+                    <article class="project-row" data-project="arjun" data-reveal="up">
+                        <div class="project-row-main">
+                            <div class="project-index">01</div>
+                            <div class="project-copy">
+                                <div class="project-title-line">
+                                    <h3 class="project-title">Arjun Portfolio</h3>
+                                    <span class="url-flag" title="Live URL currently returns 404">URL needs update (404)</span>
+                                </div>
+                                <p class="project-desc">
+                                    A high-performance portfolio website built for a creative professional.
+                                </p>
+                                <div class="project-tags">
+                                    <span>HTML5</span>
+                                    <span>CSS3</span>
+                                    <span>JavaScript</span>
+                                </div>
+                                <div class="project-actions">
+                                    <button type="button" class="btn-inline js-open-project" data-project-id="arjun">
+                                        Inspect Details
+                                    </button>
+                                    <a href="https://sreenish-hub.github.io/Arjun-portfolio/" target="_blank" rel="noopener noreferrer" class="project-ext-link">
+                                        View Live ↗
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-preview">
+                                <img src="./assets/project-arjun.png" loading="lazy" alt="Arjun Portfolio preview" />
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 02 — Luxora AI -->
+                    <article class="project-row" data-project="luxora" data-reveal="up">
+                        <div class="project-row-main">
+                            <div class="project-index">02</div>
+                            <div class="project-copy">
+                                <div class="project-title-line">
+                                    <h3 class="project-title">Luxora AI</h3>
+                                    <span class="url-flag" title="Live URL currently returns 404">URL needs update (404)</span>
+                                </div>
+                                <p class="project-desc">
+                                    Modern landing page for an AI enterprise solution, featuring glassmorphism UI.
+                                </p>
+                                <div class="project-tags">
+                                    <span>HTML5</span>
+                                    <span>CSS3</span>
+                                    <span>Glassmorphism</span>
+                                </div>
+                                <div class="project-actions">
+                                    <button type="button" class="btn-inline js-open-project" data-project-id="luxora">
+                                        Inspect Details
+                                    </button>
+                                    <a href="https://sreenish-hub.github.io/luxora-ai-landing-page/" target="_blank" rel="noopener noreferrer" class="project-ext-link">
+                                        View Live ↗
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-preview">
+                                <img src="./assets/project-luxora.png" loading="lazy" alt="Luxora AI landing page preview" />
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 03 — ThroughGlass -->
+                    <article class="project-row" data-project="throughglass" data-reveal="up">
+                        <div class="project-row-main">
+                            <div class="project-index">03</div>
+                            <div class="project-copy">
+                                <div class="project-title-line">
+                                    <h3 class="project-title">ThroughGlass</h3>
+                                    <span class="url-live">● Live</span>
+                                </div>
+                                <p class="project-desc">
+                                    Cinematic digital storefront for photographers, designed for visual impact and smooth user flow.
+                                </p>
+                                <div class="project-tags">
+                                    <span>React</span>
+                                    <span>CSS3</span>
+                                    <span>UI Design</span>
+                                </div>
+                                <div class="project-actions">
+                                    <button type="button" class="btn-inline js-open-project" data-project-id="throughglass">
+                                        Inspect Details
+                                    </button>
+                                    <a href="https://throughglass.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-ext-link">
+                                        View Live ↗
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-preview">
+                                <img src="./assets/project-throughglass.png" loading="lazy" alt="ThroughGlass storefront preview" />
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 04 — PowerFit -->
+                    <article class="project-row" data-project="powerfit" data-reveal="up">
+                        <div class="project-row-main">
+                            <div class="project-index">04</div>
+                            <div class="project-copy">
+                                <div class="project-title-line">
+                                    <h3 class="project-title">PowerFit</h3>
+                                    <span class="url-flag" title="Live URL currently returns 404">URL needs update (404)</span>
+                                </div>
+                                <p class="project-desc">
+                                    High-performance gym landing page with bold visuals and conversion-focused layout.
+                                </p>
+                                <div class="project-tags">
+                                    <span>HTML5</span>
+                                    <span>CSS3</span>
+                                    <span>Responsive</span>
+                                </div>
+                                <div class="project-actions">
+                                    <button type="button" class="btn-inline js-open-project" data-project-id="powerfit">
+                                        Inspect Details
+                                    </button>
+                                    <a href="https://sreenish-hub.github.io/PowerFit/" target="_blank" rel="noopener noreferrer" class="project-ext-link">
+                                        View Live ↗
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-preview">
+                                <img src="./assets/project-powerfit.jpg" loading="lazy" alt="PowerFit gym landing page preview" />
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHASE 7: EXPERIENCE / JOURNEY -->
+        <section id="journey" class="section journey-section" aria-labelledby="journey-heading">
+            <div class="container">
+                <div class="section-meta" data-reveal="up">
+                    <span class="meta-index">04 / MILESTONES</span>
+                    <span class="meta-tag">GROWTH &amp; CRAFT</span>
+                </div>
+
+                <h2 id="journey-heading" class="section-heading" data-reveal="up">MY JOURNEY SO FAR.</h2>
+
+                <div class="timeline">
+                    <div class="timeline-item" data-reveal="up">
+                        <div class="timeline-marker" aria-hidden="true">
+                            <span class="marker-dot"></span>
+                        </div>
+                        <div class="timeline-badge">PHASE 01</div>
+                        <div class="timeline-card">
+                            <div class="timeline-illus" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <rect x="3" y="4" width="18" height="14" rx="3" stroke="#202020" stroke-width="1.75" />
+                                    <path d="M8 20H16" stroke="#202020" stroke-width="1.75" stroke-linecap="round" />
+                                    <path d="M8 9L10.5 11L8 13M12.5 13H16" stroke="#718BFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Web &amp; Programming Foundations</h3>
+                                <p>Built strong fundamentals in HTML5, CSS3, JavaScript, and object-oriented programming with Java—focusing on clean structure and responsive layouts.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-reveal="up">
+                        <div class="timeline-marker" aria-hidden="true">
+                            <span class="marker-dot orange"></span>
+                        </div>
+                        <div class="timeline-badge">PHASE 02</div>
+                        <div class="timeline-card">
+                            <div class="timeline-illus" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="12" r="8" stroke="#202020" stroke-width="1.75" />
+                                    <circle cx="12" cy="12" r="3" fill="#EBA47F" stroke="#202020" stroke-width="1.5" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Frontend Craft &amp; Visual Design</h3>
+                                <p>Expanded into React, Bootstrap, and Figma—designing and shipping landing pages and client-style portfolios such as Arjun Portfolio, Luxora AI, and PowerFit.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-reveal="up">
+                        <div class="timeline-marker" aria-hidden="true">
+                            <span class="marker-dot blue"></span>
+                        </div>
+                        <div class="timeline-badge">PHASE 03</div>
+                        <div class="timeline-card">
+                            <div class="timeline-illus" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z" stroke="#202020" stroke-width="1.75" stroke-linejoin="round" />
+                                    <path d="M12 12L20 7.5M12 12V21M12 12L4 7.5" stroke="#718BFF" stroke-width="1.5" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Full-Stack Systems &amp; Interactive Products</h3>
+                                <p>Combined Node.js backend capabilities with modern frontend engineering, launching ThroughGlass and continuously exploring design-engineering and playful web interactions.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHASE 8: CONTACT -->
+        <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="contact-box" data-reveal="up">
+                    <div class="contact-top">
+                        <div class="section-meta">
+                            <span class="meta-index">05 / GET IN TOUCH</span>
+                            <span class="meta-tag">KERALA, INDIA</span>
+                        </div>
+
+                        <!-- Waving Mascot -->
+                        <div class="mascot-anchor contact-mascot" data-mascot="wave" aria-hidden="true">
+                            <svg class="mascot-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <ellipse cx="60" cy="108" rx="26" ry="5" fill="#202020" fill-opacity="0.10" />
+                                <!-- Waving Arm -->
+                                <g class="waving-arm">
+                                    <path d="M94 64C106 54 110 42 104 34" stroke="#202020" stroke-width="6" stroke-linecap="round" />
+                                    <circle cx="104" cy="34" r="6" fill="#EBA47F" stroke="#202020" stroke-width="2" />
+                                </g>
+                                <rect x="18" y="50" width="10" height="20" rx="5" fill="#D9C9E8" stroke="#202020" stroke-width="2.2" />
+                                <rect x="25" y="26" width="70" height="66" rx="26" fill="#718BFF" stroke="#202020" stroke-width="2.5" />
+                                <ellipse cx="44" cy="37" rx="10" ry="4" transform="rotate(-18 44 37)" fill="#FFFFFF" fill-opacity="0.34" />
+                                <rect x="35" y="45" width="50" height="28" rx="12" fill="#202020" />
+                                <g class="mascot-eyes">
+                                    <circle class="eye-pupil" cx="49" cy="59" r="4.5" fill="#F4F2EC" />
+                                    <circle class="eye-pupil" cx="71" cy="59" r="4.5" fill="#F4F2EC" />
+                                </g>
+                                <path d="M53 80C56 84 64 84 67 80" stroke="#202020" stroke-width="2.5" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <h2 id="contact-heading" class="contact-heading">LET'S BUILD SOMETHING INTERESTING.</h2>
+                    <p class="contact-subcopy">
+                        Ready to launch a thoughtful website or collaborate on a product? I'm currently open to new projects and conversations.
+                    </p>
+
+                    <div class="contact-methods">
+                        <a href="https://www.linkedin.com/in/sreenish-148a64365" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            LinkedIn ↗
+                        </a>
+                        <a href="https://github.com/sreenish-hub/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                            GitHub ↗
+                        </a>
+                        <a href="https://www.instagram.com/sreenishh_" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                            Instagram ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="logo-dot" aria-hidden="true"></span>
+                <span>SREENISH T</span>
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/sreenish-hub/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/sreenish-148a64365?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.instagram.com/sreenishh_?igsh=MW82aXRzY2JoNTk0Yg==" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+            <p class="copyright">© 2025 Sreenish T. Crafted in Kerala, India.</p>
+        </div>
+    </footer>
+
+    <!-- Project Details Dialog (Accessible Modal) -->
+    <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title">
+        <div class="dialog-inner">
+            <div class="dialog-header">
+                <span id="dialog-index" class="meta-index">01</span>
+                <button type="button" class="dialog-close" aria-label="Close project details">✕</button>
+            </div>
+            <div class="dialog-media">
+                <img id="dialog-img" src="" alt="" />
+            </div>
+            <h3 id="dialog-title" class="dialog-title"></h3>
+            <p id="dialog-desc" class="dialog-desc"></p>
+            <div id="dialog-tags" class="project-tags"></div>
+            <p id="dialog-status-note" class="dialog-status-note" hidden></p>
+            <div class="dialog-actions">
+                <a id="dialog-live-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    Open Live Demo ↗
+                </a>
+                <a href="https://github.com/sreenish-hub/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                    GitHub Profile ↗
+                </a>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
